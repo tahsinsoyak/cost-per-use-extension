@@ -150,8 +150,8 @@ export const es = createLocale({
 },
   updates: {
     eyebrow: 'Novedades de la versión {version}',
-    title: "Más perspectiva antes de comprar",
-    description: "Compara un uso menor y fija un objetivo personal antes de decidir.",
+    title: "Un nombre más claro, la misma calculadora",
+    description: "Esta actualización solo cambia el nombre y el resumen. Tus datos siguen igual.",
     scenariosTitle: "¿Y si lo usas menos?",
     scenariosDescription: "Compara el coste previsto por uso con la mitad de uso.",
     targetTitle: "Fija tu propio objetivo",

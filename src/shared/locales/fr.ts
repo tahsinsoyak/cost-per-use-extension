@@ -91,8 +91,8 @@ export const fr = createLocale({
 },
   updates: {
     eyebrow: 'Nouveautés de la version {version}',
-    title: "Plus de recul avant d’acheter",
-    description: "Comparez un usage réduit et fixez un objectif personnel avant de décider.",
+    title: "Un nom plus clair, le même calculateur",
+    description: "Cette mise à jour change seulement le nom et le résumé. Vos données restent intactes.",
     scenariosTitle: "Et si vous l’utilisez moins ?",
     scenariosDescription: "Comparez le coût prévu par utilisation avec un usage divisé par deux.",
     targetTitle: "Fixez votre objectif",

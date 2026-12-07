@@ -150,8 +150,8 @@ export const zhCN = createLocale({
 },
   updates: {
     eyebrow: '{version} 版本新功能',
-    title: "购买前，看得更清楚",
-    description: "比较较少使用的情况，设定个人目标后再决定。",
+    title: "名称更清晰，计算器不变",
+    description: "本次更新仅更改名称和简介，您的数据保持不变。",
     scenariosTitle: "如果用得更少呢？",
     scenariosDescription: "比较预计使用次数与使用次数减半时的每次使用成本。",
     targetTitle: "设定自己的目标",

@@ -237,8 +237,8 @@ export const tr = {
 },
   updates: {
     eyebrow: '{version} sürümündeki yenilikler',
-    title: "Satın almadan önce daha net bir bakış",
-    description: "Karar vermeden önce daha az kullanımı karşılaştırın ve kendi hedefinizi belirleyin.",
+    title: "Daha açık bir ad, aynı hesaplayıcı",
+    description: "Bu güncelleme yalnızca adı ve açıklamayı değiştirir. Verileriniz aynı kalır.",
     scenariosTitle: "Daha az kullanırsanız?",
     scenariosDescription: "Beklenen maliyeti, yarı yarıya kullanımdaki maliyetle karşılaştırın.",
     targetTitle: "Kendi hedefinizi belirleyin",

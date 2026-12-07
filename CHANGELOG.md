@@ -2,6 +2,12 @@
 
 All notable user-facing changes to Cost Per Use are recorded here.
 
+## [1.2.1] - 2026-12-07
+
+### Changed
+
+- Store name is now "Cost Per Use: Smart Shopping & Cost Per Wear Calculator", with refreshed localized names and summaries. No feature or permission changes.
+
 ## [1.2.0] - 2026-11-14
 
 ### Added

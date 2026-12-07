@@ -150,8 +150,8 @@ export const ja = createLocale({
 },
   updates: {
     eyebrow: 'バージョン {version} の新機能',
-    title: "買う前に、もっと納得を",
-    description: "使用回数が少ない場合を比較し、自分の目標を決めましょう。",
+    title: "名前を分かりやすく、機能はそのまま",
+    description: "今回の更新は名称と説明の変更のみです。データはそのままです。",
     scenariosTitle: "使用回数が少なかったら？",
     scenariosDescription: "予定の使用回数と半分の使用回数で、1回あたりの費用を比べられます。",
     targetTitle: "自分の目標を設定",

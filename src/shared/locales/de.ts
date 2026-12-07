@@ -107,8 +107,8 @@ export const de = createLocale({
 },
   updates: {
     eyebrow: 'Neu in Version {version}',
-    title: "Mehr Überblick vor dem Kauf",
-    description: "Vergleiche weniger Nutzung und setze dir ein eigenes Ziel.",
+    title: "Klarerer Name, gleicher Rechner",
+    description: "Dieses Update ändert nur Name und Kurztext. Deine Daten bleiben gleich.",
     scenariosTitle: "Was, wenn du es seltener nutzt?",
     scenariosDescription: "Vergleiche geplante Kosten pro Nutzung mit halb so viel Nutzung.",
     targetTitle: "Setze dein eigenes Ziel",

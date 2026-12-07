@@ -237,8 +237,8 @@ export const en = {
 },
   updates: {
     eyebrow: "New in version {version}",
-    title: "More perspective before you buy",
-    description: "Compare lower usage and set a personal target before deciding.",
+    title: "A clearer name, same calculator",
+    description: "This update only changes the name and summary. Your data stays as it was.",
     scenariosTitle: "What if you use it less?",
     scenariosDescription: "See expected cost per use alongside half as much use.",
     targetTitle: "Set your own target",

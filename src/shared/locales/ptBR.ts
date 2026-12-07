@@ -91,8 +91,8 @@ export const ptBR = createLocale({
 },
   updates: {
     eyebrow: 'Novidades da versão {version}',
-    title: "Mais perspectiva antes de comprar",
-    description: "Compare um uso menor e defina uma meta pessoal antes de decidir.",
+    title: "Um nome mais claro, a mesma calculadora",
+    description: "Esta atualização só muda o nome e o resumo. Seus dados continuam iguais.",
     scenariosTitle: "E se você usar menos?",
     scenariosDescription: "Compare o custo por uso esperado com metade do uso.",
     targetTitle: "Defina sua própria meta",
